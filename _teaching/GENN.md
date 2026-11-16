@@ -87,6 +87,7 @@ The course aims for students to gain deep knowledge of modern theoretical method
 - VI.   [Classifier Free Diffusion](https://colab.research.google.com/drive/1gtX3GO2zviz9N66Xa1ubxINULqNzUYld)
 - VII.  [Text Cleaning](https://colab.research.google.com/drive/1uP4vL8KjppUAbxShM1k4ZfbRYVBgZJ4q)
 - VIII. [Tokenization (online)](https://colab.research.google.com/drive/1zHYwCWzKef1ob9HX1RBPwIwKqWlKerNe)
+- IX.   [Text Generation with RNN](https://colab.research.google.com/drive/1riDCXcRHys12Ya7Z_J-UtLIEmPkIJ4Do)
 
 ## Recommended Literatures and Courses
 

@@ -89,6 +89,7 @@ Within the framework of the subject, students will learn about the basics of nat
 - VI.   [Embedding](https://colab.research.google.com/drive/1yTrqk--nS9f9cgiZzcy2t7sCsk87bFWf)
 - VII.  [Dimension reduction and topic modelling](https://colab.research.google.com/drive/1MZg5WyrVIS810R41xTz8o8oqussHJQVr)
 - VIII. [Dependency Parsing and Token Classification (online)](https://colab.research.google.com/drive/186xzRDoKSwcUnEbxDZxFVk35f1Xch2MZ)
+- IX.   [Text Generation](https://colab.research.google.com/drive/1CTmH_k-aMu0OsNxEcVXuF9k-nyP1dVax)
 
 ## Submitted
 
