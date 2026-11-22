@@ -88,6 +88,7 @@ The course aims for students to gain deep knowledge of modern theoretical method
 - VII.  [Text Cleaning](https://colab.research.google.com/drive/1uP4vL8KjppUAbxShM1k4ZfbRYVBgZJ4q)
 - VIII. [Tokenization (online)](https://colab.research.google.com/drive/1zHYwCWzKef1ob9HX1RBPwIwKqWlKerNe)
 - IX.   [Text Generation with RNN](https://colab.research.google.com/drive/1riDCXcRHys12Ya7Z_J-UtLIEmPkIJ4Do)
+- X.    [Transformers - LLM](https://colab.research.google.com/drive/1xNs_qNgg1wA7-LABP_Zd54V1SNQ0NUKh)
 
 ## Recommended Literatures and Courses
 
