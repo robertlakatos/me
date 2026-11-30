@@ -91,7 +91,6 @@ Within the framework of the subject, students will learn about the basics of nat
 - VIII. [Dependency Parsing and Token Classification (online)](https://colab.research.google.com/drive/186xzRDoKSwcUnEbxDZxFVk35f1Xch2MZ)
 - IX.   [Text Generation](https://colab.research.google.com/drive/1CTmH_k-aMu0OsNxEcVXuF9k-nyP1dVax)
 - X.    [Attention is all you need - Transformers](https://colab.research.google.com/drive/1ZGPPd3zO59rOBsF4BgKXDOV9Cn5gQMvF)- XI.   [GPT](https://colab.research.google.com/drive/1u_eqpEsCjlKGVEUsEjbf2lZzQVxAuOGr)
-
 - HWI.  [Pretrained Large Lanugage Modells](https://colab.research.google.com/drive/1F4koB7VoMdAgCtIhP-r1SiGuj5cn1XKJ) 
 - HWII. [Recomendation System](https://colab.research.google.com/drive/1Er5TRNYQ68GJQUa7h7wd_kNwDj3-4gsZ)
 
