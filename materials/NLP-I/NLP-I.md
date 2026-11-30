@@ -58,10 +58,8 @@ Application | Package your model into an application. Present the your pipeline 
 
 
 
-- X.    [Attention is all you need - Transformers](https://colab.research.google.com/drive/1ZGPPd3zO59rOBsF4BgKXDOV9Cn5gQMvF)
-- XI.   [GPT](https://colab.research.google.com/drive/1u_eqpEsCjlKGVEUsEjbf2lZzQVxAuOGr)
-- XII.  [Pretrained Large Lanugage Modells](https://colab.research.google.com/drive/1F4koB7VoMdAgCtIhP-r1SiGuj5cn1XKJ) 
-- XIII. [Recomendation System](https://colab.research.google.com/drive/1Er5TRNYQ68GJQUa7h7wd_kNwDj3-4gsZ)
+
+
 
 
 - N.    [Python Basics](../materials/NLP-I/labor/N-python)

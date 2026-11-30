@@ -89,6 +89,7 @@ The course aims for students to gain deep knowledge of modern theoretical method
 - VIII. [Tokenization (online)](https://colab.research.google.com/drive/1zHYwCWzKef1ob9HX1RBPwIwKqWlKerNe)
 - IX.   [Text Generation with RNN](https://colab.research.google.com/drive/1riDCXcRHys12Ya7Z_J-UtLIEmPkIJ4Do)
 - X.    [Transformers - LLM](https://colab.research.google.com/drive/1xNs_qNgg1wA7-LABP_Zd54V1SNQ0NUKh)
+- XI.   [CLIP](https://colab.research.google.com/drive/1Kt60rEIJYpDyCUfVAZCUm53Dxq8IHqUd)
 
 ## Recommended Literatures and Courses
 

@@ -55,6 +55,8 @@ The course also covers the ethical issues of AI, such as transparency, avoiding 
 - VII.  [Visualization](https://colab.research.google.com/drive/1tHD2cGYFGH7C7kntbGMMVANU08tS8Zii)
 - VIII. [Clustering](https://colab.research.google.com/drive/1MNG3_3owXo57C-mLs68t-R0bZumaLkVr)
 - IX.   [Dimension reduction and topic modelling](https://colab.research.google.com/drive/1BJtCCBKFDkMCJaSJMY4gGAmd0mdofZAt)
+- X.    [Resource Optimization and Linear Programming in Business Decision Making](https://colab.research.google.com/drive/1oTLTD2t-mBC9rOlcLnCvd32qWB71w78m)
+- XI.   Final Project presentation
 
 
 ## [Submitted](https://unidebhu-my.sharepoint.com/:x:/r/personal/lakatos_robert_inf_unideb_hu/Documents/Submission%20Form.xlsx?d=w4bea7c59f46b496dbaeed9bb2f3a50e2&csf=1&web=1&e=aMnmoK)
