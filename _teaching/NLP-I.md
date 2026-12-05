@@ -12,6 +12,8 @@ Within the framework of the subject, students will learn about the basics of nat
 
 ======
 
+## [Evaluation results can be viewed here!](https://unidebhu-my.sharepoint.com/:x:/g/personal/lakatos_robert_inf_unideb_hu/IQD_j6RjOdfwRaUGuXr1jQ63AZsm5lmS95ocDW7FKWJXdfQ?e=ZmImmk)
+
 ## [Email address of the Teacher](mailto:lakatos.robert@inf.unideb.hu)
 
 ## Consultation
@@ -25,7 +27,7 @@ Within the framework of the subject, students will learn about the basics of nat
 
 ## Requirements
 
-### Evaluation
+### [Evaluation](https://unidebhu-my.sharepoint.com/:x:/g/personal/lakatos_robert_inf_unideb_hu/IQD_j6RjOdfwRaUGuXr1jQ63AZsm5lmS95ocDW7FKWJXdfQ?e=ZmImmk)
 
 - Signature: Fewer absences than allowed. Active participation in classes. Presentation of the completed project assignment, which must be submitted in video and code formats. The code consists of a single Jupyter notebook file that runs in the Google Colab environment. The video must be a single file, smaller than 50MB, with a maximum length of 3-5 minutes.
 - Proctored Exam Rules & Details:
