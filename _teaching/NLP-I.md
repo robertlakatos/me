@@ -72,7 +72,7 @@ Within the framework of the subject, students will learn about the basics of nat
 ### Submission
 
 - **Submission deadline: 2026.12.04. 24:00 (Friday)**
-- [**Submission form**](https://forms.cloud.microsoft/e/u4Q3wsmvxb?origin=lprLink)
+- [**Submission form**]()
      - Mandatory fields: Neptun code, Video link, Source link.
      - The Preferred file-hosting service is the Google Drive and Google Colab
      - If there is more than one of you, the Neptun code can be entered as a list separated by commas.
