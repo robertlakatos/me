@@ -24,7 +24,7 @@ Regular communication and reporting are fundamental requirements for successful 
 
 1. Thesis / Dissertation, 1st Semester
     - **Regular Consultations:** Every student is encouraged and guaranteed the opportunity to regularly report on the work completed. This can occur during the announced in-person or online consultation hours, or at a pre-arranged time.
-    - **Mid-Semester Report:** Before the start of the study period (semester instruction), the student is obliged to present the work completed during the given semester. This can be done in an executive summary document of maximum one (1) page, or—if necessary—in a 5-minute video. The report must include a presentation of the completed source codes and the reviewed literature materials.
+    - **Mid-Semester Report:** Before the end of the study period (semester instruction), the student is obliged to present the work completed during the given semester. This can be done in an executive summary document of maximum one (1) page, or—if necessary—in a 5-minute video. The report must include a presentation of the completed source codes and the reviewed literature materials.
 
 2. Thesis / Dissertation, 2nd Semester (Final Semester)
     - **Regular Consultations:** Regular consultation is recommended during this critical semester to ensure the work reaches the highest professional standard by the submission deadline.
